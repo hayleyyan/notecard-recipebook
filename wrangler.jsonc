@@ -1,18 +1,19 @@
 {
-  "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "notecard-cookbook",
-  "compatibility_date": "2026-12-15",
-  "main": "./worker/index.ts",
-  "upload_source_maps": true,
-  "assets": {
-    "not_found_handling": "single-page-application"
-  },
-  "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "notecard-cookbook-db",
-      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
-      "migrations_dir": "migrations"
-    }
-  ]
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "notecard-recipebook",
+	"compatibility_date": "2026-12-15",
+	"main": "./worker/index.ts",
+	"upload_source_maps": true,
+	"assets": {
+		"directory": "./dist",
+		"not_found_handling": "single-page-application"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "notecard-recipebook-db",
+			"database_id": "b1d23df6-f030-4895-89f4-30e54dd73d18",
+			"migrations_dir": "migrations"
+		}
+	]
 }
